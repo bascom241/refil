@@ -8,7 +8,7 @@ import { VerifyTokenSchema } from "./types/VerifyTokenRequest.type.js";
 import { ForgotPasswordSchema } from "./types/ForgotRequest.types.js";
 import { VerifyPasswordSchema } from "./types/VerifyPasswordRequest.types.js";
 import { ResetPasswordSchema } from "./types/ResetPassword.types.js";
-import { AddressSchema } from "../address/types/LocationRequest.types.js";
+import { AddressSchema } from "../features/address/types/LocationRequest.types.js";
 import { validateToken } from "../middlewares/authenticate.middleware.js";
 import { RefreshRequestSchema } from "./types/RefreshRequest.type.js";
 

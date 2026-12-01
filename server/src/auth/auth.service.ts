@@ -5,15 +5,16 @@ import type { RegisterRequestDto } from "./types/RegisterRequest.type.js";
 import { UserExistsError } from "../errors/UserExitsError.js";
 import bcrypt from "bcryptjs";
 import { generateToken } from "../../utils/generateToken.js";
+
 import type { RegisterResponse } from "./types/RegisterResponse.js";
-import { createAddress } from "../address/address.service.js";
+import { createAddress } from "../features/address/services/address.service.js";
 import { sendVerificationSms, sendResetPassord } from "../services/brevoSms.service.js";
 import type { LoginRequestDto } from "./types/LoginRequest.type.js";
 import type { LoginResponse } from "./types/LoginResponse.js";
 import { UserNotFoundError } from "../errors/UserNotFoundError.js";
 import { InvalidCredentialsError } from "../errors/UnAuthorizedError.js";
 import type { VerifyTokenRequest } from "./types/VerifyTokenRequest.type.js";
-import type { AddressDto } from "../address/types/LocationRequest.types.js";
+import type { AddressDto } from "../features/address/types/LocationRequest.types.js";
 import type { ForgotPasswordRequest } from "./types/ForgotRequest.types.js";
 import type{ VerifyPasswordRequestDto } from "./types/VerifyPasswordRequest.types.js";
 import type { ResetPasswordRequestDto } from "./types/ResetPassword.types.js";

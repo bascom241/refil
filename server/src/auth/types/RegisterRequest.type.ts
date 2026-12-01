@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { UserRole } from "./UserRole.type.js";
-import { AddressSchema } from "../../address/types/LocationRequest.types.js";
+
 
 export const RegisterRequestSchema = z.object({
   firstName: z.string().min(2, "FirstName is too short").trim(),

@@ -16,7 +16,7 @@ export const generateToken = (payload: TokenPayload) => {
 export const generateRefreshToken = (payload: RefreshTokenPayload) => {
     const secret = process.env.REFRESH_TOKEN_SECRET;
     if (!secret) {
-        throw new Error("REFRESH_TOKEN is not defined")
+        throw new Error("REFRESH_TOKEN_SECRET is not defined")
     }
     return jwt.sign({ ...payload, tokenUse: "refresh" }, secret, { expiresIn: "3d" })
 }

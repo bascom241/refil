@@ -1,6 +1,6 @@
 import mongoose, {Schema} from "mongoose"
-import { LocationType } from "./types/location.types.js"
-import { AddressStatus } from "./types/AddressStatus.enum.js"
+import { LocationType } from "../types/location.types.js"
+import { AddressStatus } from "../types/AddressStatus.enum.js"
 
 const addressSchema = new Schema ({
     user: {

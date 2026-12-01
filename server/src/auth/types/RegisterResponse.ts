@@ -1,6 +1,5 @@
 
 
-import type { LocationResponse } from "../../address/types/LocationResponse.js"
 
 export interface RegisterResponse {
     phoneNumber: string

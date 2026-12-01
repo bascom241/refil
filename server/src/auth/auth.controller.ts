@@ -3,7 +3,7 @@ import type { RegisterRequestDto } from "./types/RegisterRequest.type.js";
 import { addAddress, forgotPassword, loginUser, refreshUserTokens, registerUser, verifyResetPassowrd, verifyToken } from "./auth.service.js";
 import type { VerifyTokenRequest } from "./types/VerifyTokenRequest.type.js";
 import type { LoginRequestDto } from "./types/LoginRequest.type.js";
-import type { AddressDto } from "../address/types/LocationRequest.types.js";
+import type { AddressDto } from "../features/address/types/LocationRequest.types.js";
 import type { ValidateRequestType } from "../middlewares/authenticate.middleware.js";
 import type { ForgotPasswordRequest } from "./types/ForgotRequest.types.js";
 import type { VerifyPasswordRequestDto } from "./types/VerifyPasswordRequest.types.js";

@@ -1,8 +1,8 @@
-import { ResourceNotFoundError, UserNotFoundError } from "../errors/NotFoundError.js";
-import type { AddressDto } from "./types/LocationRequest.types.js";
-import userModel from "../auth/auth.model.js"
-import type { LocationResponse } from "./types/LocationResponse.js";
-import addressModel from "./address.model.js";
+import { ResourceNotFoundError, UserNotFoundError } from "../../../errors/NotFoundError.js";
+import type { AddressDto } from "../types/LocationRequest.types.js";
+import userModel from "../../auth/models/auth.model.js"
+import type { LocationResponse } from "../types/LocationResponse.js";
+import addressModel from "../models/address.model.js";
 
 
 export const createAddress = async (data: AddressDto, userId: string): Promise<LocationResponse> => {
@@ -40,7 +40,6 @@ export const createAddress = async (data: AddressDto, userId: string): Promise<L
         additionalInfo: address.additionalInfo,
         state: address.state,
         city: address.city
-
     }
 
 }
